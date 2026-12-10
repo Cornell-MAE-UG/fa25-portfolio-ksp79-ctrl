@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Fluid-Mechanical Dissection
+title: 3270TorqueWrench
 description: Class project
 technologies: 
 fontsize: 11pt 
@@ -12,4 +12,4 @@ image: /assets/images/
 ---
 
 
-We're taking apart a weed whacker
+Project
