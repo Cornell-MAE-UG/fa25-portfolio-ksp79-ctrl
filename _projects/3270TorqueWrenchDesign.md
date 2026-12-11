@@ -16,6 +16,7 @@ image: /assets/images/cad_iso.png
 </style>
 
 <div class="wrench" markdown="1">
+  
 # MAE 3270 Design Project: 3/8 in Drive Torque Wrench (600 in-lbf)
 
 *Worked: Alone.*
