@@ -11,7 +11,11 @@ header-includes:
   - \pagenumbering{gobble}
 image: /assets/images/cad_iso.png
 ---
+<style>
+.wrench img { max-width: 600px; width: 100%; height: auto; display: block; margin: 1em auto; }
+</style>
 
+<div class="wrench" markdown="1">
 # MAE 3270 Design Project: 3/8 in Drive Torque Wrench (600 in-lbf)
 
 *Worked: Alone.*
@@ -165,3 +169,4 @@ I would talk to experienced engineers and machinists, and ask suppliers and metr
 
 **4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 Materials, tools, software, standards, and manufacturing methods keep changing, and real products need knowledge that no single course covers. I plan to keep learning on the job by asking questions and seeking mentors, take on projects that stretch my skills, read standards and technical papers, and build projects of my own so that I keep applying what I learn.
+</div>
