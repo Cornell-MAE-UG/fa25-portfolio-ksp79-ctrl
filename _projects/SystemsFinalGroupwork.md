@@ -13,7 +13,7 @@ image: /assets/images/systems_step_response.png
 
 ## Final Project Report
 
-[Download the final project report (PDF)]({{ "/assets/files/Systems_Final_Report.pdf" | relative_url }})
+[Download the final project report (PDF)]({{ "/assets/images/Systems_Final_Report.pdf" | relative_url }})
 
 <object data="{{ '/assets/files/Systems_Final_Report.pdf' | relative_url }}" type="application/pdf" width="100%" height="900px" aria-label="MAE 3260 final project report">
   <p>Your browser can't show the PDF here. <a href="{{ '/assets/files/Systems_Final_Report.pdf' | relative_url }}">Download the report (PDF)</a>.</p>
