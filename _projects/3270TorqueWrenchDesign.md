@@ -60,6 +60,10 @@ The FEM deflection (0.467 in) is about 11% larger than the hand calculation (0.4
 
 **Design summary:** Ti-6Al-4V (annealed) tapered handle, constant thickness b = 1.15 in, width tapering linearly from 0.50 in at the drive to 0.15 in at the tip, with a 3/8 in square drive (two blocks, 0.1 in and 0.4 in tall) and a [FILLET RADIUS] in fillet where the drive meets the handle. The load point is L = 22.19 in from the drive center, so the load for a 600 in-lbf torque is F = T/L = 27.04 lbf.
 
+**Hand Calculations**
+
+![Hand calculation, page 1]({{ "/assets/images/hand_calc_1.png" | relative_url }})
+
 **CAD model (Autodesk Fusion):**
 
 ![CAD isometric view]({{ "/assets/images/cad_iso.png" | relative_url }})
