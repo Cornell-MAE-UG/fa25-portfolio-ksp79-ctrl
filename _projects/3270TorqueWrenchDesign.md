@@ -31,7 +31,7 @@ Baseline: M42 steel, L = 16 in, b = 0.5 in (thickness), h = 0.45 in (width).
 | Maximum normal stress | 35.56 ksi | 96.2 ksi (at the drive/handle junction) |
 | Load-point deflection | 0.421 in | 0.467 in |
 
-FEM model: static structural, Ansys Workbench 2026 R1. Material M42 (E = 32e6 psi, nu = 0.29). Fixed support on the outer faces of the upper 0.4 in of the drive; lateral force F = T/L = 37.5 lbf at the handle end. Mesh: 4,669 nodes, 1,623 elements.
+FEM model: static structural, Ansys Workbench 2026 R1. Material M42 (E = 32e6 psi, nu = 0.29). Fixed support on the outer faces of the upper 0.4 in of the drive; lateral force F = T/L = 37.5 lbf at the handle end. Mesh: 4,669 nodes, 1,623 elements
 
 ![Baseline FEM normal stress]({{ "/assets/images/baseline_stress.png" | relative_url }})
 ![Baseline FEM deflection]({{ "/assets/images/baseline_deflection.png" | relative_url }})
